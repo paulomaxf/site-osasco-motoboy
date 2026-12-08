@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0066cc"/>
+      <stop offset="100%" style="stop-color:#0052a3"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="32" fill="url(#bg)"/>
+  <g transform="translate(96, 100)">
+    <!-- Moto silhouette -->
+    <path d="M-35 15 L-35 5 L-15 5 L-5 -10 L20 -10 L30 5 L45 5 L45 15 Z" fill="#fff" opacity="0.9"/>
+    <circle cx="-25" cy="20" r="12" fill="none" stroke="#fff" stroke-width="3" opacity="0.9"/>
+    <circle cx="25" cy="20" r="12" fill="none" stroke="#fff" stroke-width="3" opacity="0.9"/>
+    <!-- Handlebars -->
+    <path d="M-35 5 L-45 -10" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+    <path d="M-45 -10 L-50 -15" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+    <!-- Seat -->
+    <path d="M-5 15 L25 15" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.9"/>
+  </g>
+  <text x="96" y="165" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="bold" font-size="14" opacity="0.9">BARUERI</text>
+</svg>
