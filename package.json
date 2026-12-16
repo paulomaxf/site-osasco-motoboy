@@ -1,7 +1,7 @@
 {
   "name": "camelo-entregas",
   "version": "1.0.0",
-  "description": "Camelo Entregas - Motofrete rápido em Barueri e região. Entregas em minutos, sem contrato, sem comissões.",
+  "description": "Camelo Entregas - Motofrete rápido em Osasco e região. Entregas em minutos, sem contrato, sem comissões.",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -12,7 +12,7 @@
   "keywords": [
     "motofrete",
     "entregas",
-    "barueri",
+    "osasco",
     "camelo-entregas",
     "landing-page",
     "static-site",

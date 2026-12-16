@@ -1,6 +1,6 @@
-# 🏍️ Motoboy Barueri - Site Institucional
+# 🏍️ Motoboy Osasco - Site Institucional
 
-Site moderno, responsivo e otimizado para o serviço de motoboy/entregas em Barueri, SP.
+Site moderno, responsivo e otimizado para o serviço de motoboy/entregas em Osasco, SP.
 
 ## ✨ Características
 
@@ -30,7 +30,7 @@ npm run preview
 ## 📁 Estrutura do Projeto
 
 ```
-motoboy-barueri/
+motoboy-osasco/
 ├── public/                 # Assets estáticos (copiados para dist/)
 │   ├── favicon.ico
 │   ├── sw.js              # Service Worker (PWA)

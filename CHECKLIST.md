@@ -1,13 +1,13 @@
 # CHECKLIST DE VERIFICAÇÃO COMPLETA
-## CAMELO ENTREGAS - BARUERI
+## CAMELO ENTREGAS - OSASCO
 
 ---
 
 ### ✅ BUILD & DEPLOY
 - **Build Vite**: SUCESSO (`npm run build`)
 - **Deploy Vercel**: SUCESSO
-- **URL Produção**: https://motoboy-barueri.vercel.app
-- **URL Inspecionar**: https://vercel.com/papulo-sergiootavios-projects/motoboy-barueri/62Bt8MGVFkcggs7gL73Wo5YvjUsh
+- **URL Produção**: https://motoboy-osasco.vercel.app
+- **URL Inspecionar**: https://vercel.com/papulo-sergiootavios-projects/motoboy-osasco/62Bt8MGVFkcggs7gL73Wo5YvjUsh
 
 ---
 
@@ -147,5 +147,5 @@
 
 ## ✅ TODOS OS TESTES PASSARAM
 
-📍 **URL DE PRODUÇÃO**: https://motoboy-barueri.vercel.app  
+📍 **URL DE PRODUÇÃO**: https://motoboy-osasco.vercel.app  
 📍 **URL DEV LOCAL**: http://localhost:3000 (rodando)
