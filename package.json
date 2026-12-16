@@ -1,7 +1,7 @@
 {
-  "name": "motoboy-barueri",
+  "name": "camelo-entregas",
   "version": "1.0.0",
-  "description": "Site institucional do Motoboy Barueri - Entregas Rápidas e Urgentes",
+  "description": "Camelo Entregas - Motofrete rápido em Barueri e região. Entregas em minutos, sem contrato, sem comissões.",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,14 +10,21 @@
     "deploy": "npm run build && npx gh-pages -d dist"
   },
   "keywords": [
-    "motoboy",
+    "motofrete",
     "entregas",
     "barueri",
+    "camelo-entregas",
     "landing-page",
-    "static-site"
+    "static-site",
+    "pwa"
   ],
-  "author": "Paulo Max F.",
+  "author": "Camelo Entregas",
   "license": "MIT",
+  "homepage": "https://www.cameloentregas.com.br",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SEU_USUARIO/camelo-entregas.git"
+  },
   "devDependencies": {
     "vite": "^5.4.0",
     "gh-pages": "^6.1.1"

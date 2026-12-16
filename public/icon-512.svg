@@ -16,6 +16,9 @@
     <path d="M-120 -25 L-135 -40" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
     <!-- Seat -->
     <path d="M-15 40 L65 40" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+    <!-- Camel hump indicator -->
+    <path d="M-25 -15 Q-12 -45 0 -15" stroke="#ffd700" stroke-width="4" fill="none" opacity="0.9"/>
   </g>
-  <text x="256" y="440" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="bold" font-size="36" opacity="0.9">BARUERI</text>
+  <text x="256" y="430" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="bold" font-size="32" opacity="0.9">CAMELO</text>
+  <text x="256" y="465" text-anchor="middle" fill="#fff" font-family="system-ui, sans-serif" font-weight="600" font-size="26" opacity="0.8">ENTREGAS</text>
 </svg>

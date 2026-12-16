@@ -1,7 +1,7 @@
 {
-  "name": "Motoboy Barueri - Entregas Rápidas",
-  "short_name": "Motoboy Barueri",
-  "description": "Entregas rápidas e urgentes em Barueri e região. Orçamento sem compromisso.",
+  "name": "Camelo Entregas - Motofrete Rápido",
+  "short_name": "Camelo Entregas",
+  "description": "Motofrete rápido em Osasco e região. Entregas em minutos, sem contrato, sem comissões. Calcule seu frete e acompanhe em tempo real.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0066cc",
@@ -21,14 +21,23 @@
       "purpose": "any maskable"
     }
   ],
-  "categories": ["business", "utilities"],
+  "categories": ["business", "utilities", "productivity"],
   "shortcuts": [
+    {
+      "name": "Calcular Frete",
+      "short_name": "Frete",
+      "description": "Calcular valor do frete instantaneamente",
+      "url": "/#calcule-frete",
+      "icons": [{ "src": "icon-192.svg", "sizes": "192x192" }]
+    },
     {
       "name": "Chamar no WhatsApp",
       "short_name": "WhatsApp",
       "description": "Abrir conversa no WhatsApp",
       "url": "https://wa.me/551131361615",
-      "icons": [{ "src": "whatsapp-icon.png", "sizes": "192x192" }]
+      "icons": [{ "src": "icon-192.svg", "sizes": "192x192" }]
     }
-  ]
+  ],
+  "screenshots": [],
+  "prefer_related_applications": false
 }

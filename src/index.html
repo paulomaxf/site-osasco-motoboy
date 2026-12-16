@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Motoboy Barueri - Entregas rápidas e urgentes em Barueri e região. Orçamento sem compromisso.">
+    <meta name="description" content="Camelo Entregas - Motofrete rápido em Osasco e região. Entregas em minutos, sem contrato, sem comissões. Calcule seu frete e acompanhe em tempo real.">
     <meta name="theme-color" content="#0066cc">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="Motoboy Barueri">
-    <title>Motoboy Barueri - Entregas Rápidas e Urgentes</title>
+    <meta name="apple-mobile-web-app-title" content="Camelo Entregas">
+    <title>Camelo Entregas - Motofrete Rápido em Osasco e Região</title>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="./styles/main.css">
@@ -18,25 +18,28 @@
     <link rel="icon" type="image/svg+xml" sizes="192x192" href="/icon-192.svg">
     <link rel="icon" type="image/svg+xml" sizes="512x512" href="/icon-512.svg">
     <!-- SEO / Social -->
-    <meta property="og:title" content="Motoboy Barueri - Entregas Rápidas e Urgentes">
-    <meta property="og:description" content="Entregas rápidas e urgentes em Barueri e região. Orçamento sem compromisso.">
+    <meta property="og:title" content="Camelo Entregas - Motofrete Rápido em Osasco e Região">
+    <meta property="og:description" content="Entregas em minutos, sem contrato, sem comissões. Solicite pelo site ou app, preço na hora, acompanhamento em tempo real.">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=1200&q=80">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1584464491033-06628f3a6b7c?w=1200&q=80">
+    <meta property="og:url" content="https://www.cameloentregas.com.br">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Motoboy Barueri - Entregas Rápidas e Urgentes">
-    <meta name="twitter:description" content="Entregas rápidas e urgentes em Barueri e região. Orçamento sem compromisso.">
+    <meta name="twitter:title" content="Camelo Entregas - Motofrete Rápido em Osasco e Região">
+    <meta name="twitter:description" content="Entregas em minutos, sem contrato, sem comissões. Solicite pelo site ou app, preço na hora, acompanhamento em tempo real.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1584464491033-06628f3a6b7c?w=1200&q=80">
     <!-- Schema.org LocalBusiness -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      "name": "Motoboy Barueri",
-      "description": "Entregas rápidas e urgentes em Barueri e região",
+      "name": "Camelo Entregas",
+      "description": "Motofrete rápido em Osasco e região. Entregas em minutos, sem contrato, sem comissões.",
       "telephone": "+551131361615",
-      "url": "https://seu-dominio.com",
+      "email": "motoboyccr@gmail.com",
+      "url": "https://www.cameloentregas.com.br",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Barueri",
+        "addressLocality": "Osasco",
         "addressRegion": "SP",
         "addressCountry": "BR"
       },
@@ -46,75 +49,518 @@
         "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
         "opens": "00:00",
         "closes": "23:59"
-      }
+      },
+      "sameAs": [
+        "https://wa.me/551131361615"
+      ]
     }
     </script>
 </head>
 <body>
-    <!-- Cabeçalho -->
-    <header class="header">
+    <!-- Cabeçalho com Navegação -->
+    <header class="header" id="header">
         <div class="container">
-            <div class="header-content">
-                <div class="logo">MOTOBOY BARUERI</div>
-                <div class="contact-info">
-                    <span><i class="fas fa-phone"></i> (11) 3136-1615</span>
-                    <span>PREÇO A PARTIR DE R$14</span>
+            <div class="header-inner">
+                <!-- Logo -->
+                <a href="#home" class="logo" aria-label="Camelo Entregas - Início">
+                    <span class="logo-main">CAMELO ENTREGAS</span>
+                    <span class="logo-subtitle">Osasco</span>
+                </a>
+
+                <!-- Navegação Desktop -->
+                <nav class="nav-desktop" aria-label="Navegação principal">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link" data-nav-link>HOME</a></li>
+                        <li><a href="#sobre" class="nav-link" data-nav-link>SOBRE</a></li>
+                        <li><a href="#trabalhe-conosco" class="nav-link" data-nav-link>TRABALHE CONOSCO</a></li>
+                        <li><a href="#integracao" class="nav-link" data-nav-link>INTEGRAÇÃO</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Ações do Header -->
+                <div class="header-actions">
+                    <div class="contact-info">
+                        <span><i class="fas fa-phone"></i> (11) 3136-1615</span>
+                        <span>PREÇO A PARTIR DE R$14</span>
+                    </div>
+                    <a href="https://wa.me/551131361615" class="cta-button cta-button--secondary header-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chamar no WhatsApp">
+                        <i class="fab fa-whatsapp"></i> WHATSAPP
+                    </a>
                 </div>
+
+                <!-- Hamburger Menu (Mobile) -->
+                <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-mobile">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
             </div>
+
+            <!-- Navegação Mobile -->
+            <nav class="nav-mobile" id="nav-mobile" aria-label="Navegação mobile" hidden>
+                <ul class="nav-mobile-list">
+                    <li><a href="#home" class="nav-mobile-link" data-nav-link>HOME</a></li>
+                    <li><a href="#sobre" class="nav-mobile-link" data-nav-link>SOBRE</a></li>
+                    <li><a href="#trabalhe-conosco" class="nav-mobile-link" data-nav-link>TRABALHE CONOSCO</a></li>
+                    <li><a href="#integracao" class="nav-mobile-link" data-nav-link>INTEGRAÇÃO</a></li>
+                    <li class="nav-mobile-divider"></li>
+                    <li>
+                        <a href="https://wa.me/551131361615" class="nav-mobile-whatsapp" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-whatsapp"></i> CHAMAR NO WHATSAPP
+                        </a>
+                    </li>
+                </ul>
+            </nav>
         </div>
     </header>
 
-    <!-- Seção Hero -->
-    <section class="hero">
+    <!-- SEÇÃO HOME / HERO -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
         <div class="container">
-            <h1>ENTREGAS RÁPIDAS E URGENTES<br><span class="subtitle">ORÇAMENTO SEM COMPROMISSO</span></h1>
-            <p>Soluções logísticas confiáveis para Barueri com agilidade e excelência</p>
-            <a href="https://wa.me/551131361615" class="cta-button" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-whatsapp"></i> SOLICITAR ENTREGA
-            </a>
+            <div class="value-prop">
+                <div class="value-prop-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Entregas em minutos</span>
+                </div>
+                <div class="value-prop-item">
+                    <i class="fas fa-ban"></i>
+                    <span>Sem contrato</span>
+                </div>
+                <div class="value-prop-item">
+                    <i class="fas fa-percent"></i>
+                    <span>Sem comissões</span>
+                </div>
+            </div>
+            <h1 id="hero-title">MOTOFRETE RÁPIDO EM<br><span class="subtitle">BARUERI E REGIÃO</span></h1>
+            <p>Solicite pelo site ou app, preço na hora, localização automática do motoboy mais próximo e acompanhamento em tempo real</p>
+            <div class="hero-buttons">
+                <a href="#calcule-frete" class="cta-button" data-scroll>
+                    <i class="fas fa-calculator"></i> CALCULE SEU FRETE
+                </a>
+                <a href="https://wa.me/551131361615" class="cta-button cta-button--secondary" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-whatsapp"></i> CHAMAR NO WHATSAPP
+                </a>
+            </div>
         </div>
     </section>
 
-    <!-- Seção de Serviços -->
-    <section class="services">
+    <!-- SEÇÃO SOBRE -->
+    <section id="sobre" class="about" aria-labelledby="sobre-title">
         <div class="container">
-            <h2>NOSSOS SERVIÇOS</h2>
-
-            <div class="service-grid">
-                <article class="service-card">
-                    <img src="https://ts2.mm.bing.net/th?id=OIP.1FPOvVxX2ephZPaOw2ZLEQHaE7&pid=15.1" alt="Motoboy em entrega" class="service-img">
-                    <div class="service-content">
-                        <h3>ENTREGAS EXPRESSAS</h3>
-                        <p>Documentos e encomendas entregues em até 1 hora na região de Barueri.</p>
+            <header class="section-header">
+                <h2 id="sobre-title">SOBRE A CAMELO ENTREGAS</h2>
+                <p class="section-subtitle">Compromisso, seriedade, profissionalismo e inovação em cada entrega</p>
+            </header>
+            <div class="about-grid">
+                <article class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-handshake"></i>
                     </div>
+                    <h3>Compromisso</h3>
+                    <p>Cumprimos o que prometemos. Cada entrega é tratada com a máxima prioridade e responsabilidade.</p>
                 </article>
-
-                <article class="service-card">
-                    <img src="https://bing.com/th/id/BCO.8c379612-8a89-433d-835a-220b6c240075.png" alt="Entrega corporativa" class="service-img">
-                    <div class="service-content">
-                        <h3>SERVIÇO CORPORATIVO</h3>
-                        <p>Atendimento especial para empresas com relatório de entregas.</p>
+                <article class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-shield-alt"></i>
                     </div>
+                    <h3>Seriedade</h3>
+                    <p>Operamos com transparência total. Preços justos, sem taxas escondidas ou surpresas.</p>
                 </article>
-
-                <article class="service-card">
-                    <img src="https://www.yumpu.com/en/image/facebook/62657147.jpg" alt="Edifícios em Barueri" class="service-img">
-                    <div class="service-content">
-                        <h3>ENTREGAS EM CONDOMÍNIOS</h3>
-                        <p>Acesso facilitado a todos os edifícios comerciais e residenciais.</p>
+                <article class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-user-tie"></i>
                     </div>
+                    <h3>Profissionalismo</h3>
+                    <p>Equipe treinada, uniformizada e preparada para atender com excelência e cordialidade.</p>
                 </article>
+                <article class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Inovação</h3>
+                    <p>Tecnologia de ponta para otimizar rotas, reduzir custos e oferecer a melhor experiência.</p>
+                </article>
+            </div>
+
+            <!-- Diferenciais integrados na seção Sobre -->
+            <div class="differentials-section" aria-labelledby="diferenciais-title">
+                <h3 id="diferenciais-title" class="section-subtitle" style="margin-top: 3rem; margin-bottom: 2rem;">NOSSOS DIFERENCIAIS</h3>
+                <div class="differentials-grid">
+                    <article class="differential-card">
+                        <div class="differential-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Solicitação por Site/App</h3>
+                        <p>Faça seu pedido direto pelo site ou aplicativo, sem burocracia.</p>
+                    </article>
+                    <article class="differential-card">
+                        <div class="differential-icon">
+                            <i class="fas fa-tag"></i>
+                        </div>
+                        <h3>Preço na Hora</h3>
+                        <p>Cotação instantânea com origem, destino e tipo de objeto.</p>
+                    </article>
+                    <article class="differential-card">
+                        <div class="differential-icon">
+                            <i class="fas fa-location-arrow"></i>
+                        </div>
+                        <h3>Profissional Mais Próximo</h3>
+                        <p>Localização automática do motoboy mais próximo para agilidade.</p>
+                    </article>
+                    <article class="differential-card">
+                        <div class="differential-icon">
+                            <i class="fas fa-satellite"></i>
+                        </div>
+                        <h3>Acompanhamento em Tempo Real</h3>
+                        <p>Rastreie sua entrega do início ao fim no mapa.</p>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Como Funciona -->
+            <div class="how-it-works-section" aria-labelledby="como-funciona-title">
+                <h3 id="como-funciona-title" class="section-subtitle" style="margin-top: 3rem; margin-bottom: 2rem;">COMO FUNCIONA</h3>
+                <p class="section-subtitle" style="margin-bottom: 2rem;">Em apenas 3 passos sua entrega está a caminho</p>
+                <div class="steps-grid">
+                    <article class="step-card">
+                        <div class="step-number">1</div>
+                        <div class="step-icon">
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+                        <h3>Cadastre-se</h3>
+                        <p>Crie sua conta gratuitamente no site ou app. Sem contrato, sem mensalidade.</p>
+                    </article>
+                    <article class="step-card">
+                        <div class="step-number">2</div>
+                        <div class="step-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Realize sua Cotação</h3>
+                        <p>Informe origem, destino e tipo de objeto. Receba o preço na hora.</p>
+                    </article>
+                    <article class="step-card">
+                        <div class="step-number">3</div>
+                        <div class="step-icon">
+                            <i class="fas fa-location-dot"></i>
+                        </div>
+                        <h3>Acompanhe em Tempo Real</h3>
+                        <p>Motoboy mais próximo é acionado. Rastreie a entrega até a conclusão.</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO TRABALHE CONOSCO -->
+    <section id="trabalhe-conosco" class="work-with-us" aria-labelledby="trabalhe-title">
+        <div class="container">
+            <header class="section-header">
+                <h2 id="trabalhe-title">TRABALHE CONOSCO</h2>
+                <p class="section-subtitle">Faça parte da equipe Camelo Entregas</p>
+            </header>
+            <div class="work-grid">
+                <div class="work-info">
+                    <h3>Vantagens de ser um parceiro Camelo</h3>
+                    <ul class="benefits-list">
+                        <li><i class="fas fa-check"></i> <strong>Flexibilidade total:</strong> Você define seus horários e dias de trabalho</li>
+                        <li><i class="fas fa-check"></i> <strong>Ganhos atrativos:</strong> Remuneração por entrega + bônus por desempenho</li>
+                        <li><i class="fas fa-check"></i> <strong>Sem taxa de adesão:</strong> Cadastro gratuito, sem mensalidades</li>
+                        <li><i class="fas fa-check"></i> <strong>App intuitivo:</strong> Receba chamadas, navegue e gerencie ganhos</li>
+                        <li><i class="fas fa-check"></i> <strong>Suporte 24h:</strong> Equipe de apoio sempre disponível</li>
+                        <li><i class="fas fa-check"></i> <strong>Segurança:</strong> Seguro de vida e acidentes pessoais incluso</li>
+                    </ul>
+                </div>
+                <div class="work-requirements">
+                    <h3>Requisitos</h3>
+                    <ul class="requirements-list">
+                        <li><i class="fas fa-check"></i> Motocicleta própria (ano 2015 ou superior)</li>
+                        <li><i class="fas fa-check"></i> CNH categoria A definitiva</li>
+                        <li><i class="fas fa-check"></i> Documentação da moto em dia</li>
+                        <li><i class="fas fa-check"></i> Smartphone com Android 8+ ou iOS 13+</li>
+                        <li><i class="fas fa-check"></i> Mochila térmica (fornecemos opcional)</li>
+                        <li><i class="fas fa-check"></i> Disponibilidade para atuar em Osasco e região</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="work-cta" style="text-align: center; margin-top: 3rem;">
+                <a href="https://wa.me/551131361615" class="cta-button cta-button--secondary" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-whatsapp"></i> QUERO SER PARCEIRO - CHAMAR NO WHATSAPP
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO INTEGRAÇÃO -->
+    <section id="integracao" class="integration" aria-labelledby="integracao-title">
+        <div class="container">
+            <header class="section-header">
+                <h2 id="integracao-title">INTEGRAÇÃO PARA EMPRESAS</h2>
+                <p class="section-subtitle">Automatize suas entregas com nossa API e plugins</p>
+            </header>
+            <div class="integration-grid">
+                <article class="integration-card">
+                    <div class="integration-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>API REST Completa</h3>
+                    <p>Integre nosso sistema ao seu ERP, e-commerce ou app. Documentação Swagger, webhooks para status em tempo real e sandbox para testes.</p>
+                    <a href="#" class="integration-link">Ver documentação <i class="fas fa-arrow-right"></i></a>
+                </article>
+                <article class="integration-card">
+                    <div class="integration-icon">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3>Plugins Prontos</h3>
+                    <p>Plugins para as principais plataformas: WooCommerce, Shopify, Nuvemshop, VTEX, Magento. Instalação em poucos cliques.</p>
+                    <a href="#" class="integration-link">Ver plugins <i class="fas fa-arrow-right"></i></a>
+                </article>
+                <article class="integration-card">
+                    <div class="integration-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Painel Corporativo</h3>
+                    <p>Gestão centralizada de entregas: relatórios, faturamento, rastreamento em lote, múltiplos usuários e centros de custo.</p>
+                    <a href="#" class="integration-link">Conhecer painel <i class="fas fa-arrow-right"></i></a>
+                </article>
+            </div>
+            <div class="integration-cta" style="text-align: center; margin-top: 3rem;">
+                <h3>Precisa de integração personalizada?</h3>
+                <p style="margin: 1rem 0; color: var(--color-text-light);">Nossa equipe técnica ajuda a implementar a solução ideal para seu negócio.</p>
+                <a href="https://wa.me/551131361615" class="cta-button" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-whatsapp"></i> FALAR COM ESPECIALISTA
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO APLICATIVO -->
+    <section class="app-section" aria-labelledby="app-title">
+        <div class="container">
+            <div class="app-content">
+                <div class="app-text">
+                    <h2 id="app-title">BAIXE NOSSO APP</h2>
+                    <p>Tenha o Camelo Entregas na palma da mão. Solicite motofrete, acompanhe entregas e gerencie seus pedidos com facilidade.</p>
+                    <div class="app-buttons">
+                        <a href="#" class="app-btn" aria-label="Baixar na App Store">
+                            <i class="fab fa-apple"></i>
+                            <span>App Store</span>
+                        </a>
+                        <a href="#" class="app-btn" aria-label="Baixar no Google Play">
+                            <i class="fab fa-google-play"></i>
+                            <span>Google Play</span>
+                        </a>
+                    </div>
+                    <p class="app-note">Disponível para iOS e Android</p>
+                </div>
+                <div class="app-visual" aria-hidden="true">
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="mockup-header">Camelo Entregas</div>
+                            <div class="mockup-map"></div>
+                            <div class="mockup-status">Motoboy a caminho • 3 min</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO CALCULE SEU FRETE -->
+    <section id="calcule-frete" class="calculate-freight" aria-labelledby="frete-title">
+        <div class="container">
+            <header class="section-header">
+                <h2 id="frete-title">CALCULE SEU FRETE AQUI</h2>
+                <p class="section-subtitle">Preencha os dados e receba o valor instantaneamente</p>
+            </header>
+            <form id="freight-form" class="freight-form" novalidate>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="origin">Origem <span class="required" aria-hidden="true">*</span></label>
+                        <input type="text" id="origin" name="origin" placeholder="Ex: Alphaville, Osasco - SP" required autocomplete="address-line1">
+                    </div>
+                    <div class="form-group">
+                        <label for="destination">Destino <span class="required" aria-hidden="true">*</span></label>
+                        <input type="text" id="destination" name="destination" placeholder="Ex: Centro, Osasco - SP" required autocomplete="address-line2">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="object-type">Tipo de Objeto <span class="required" aria-hidden="true">*</span></label>
+                        <select id="object-type" name="objectType" required>
+                            <option value="">Selecione...</option>
+                            <option value="documento">Documento/Envelope</option>
+                            <option value="pequeno">Pacote Pequeno (até 2kg)</option>
+                            <option value="medio">Pacote Médio (2kg a 5kg)</option>
+                            <option value="grande">Pacote Grande (5kg a 10kg)</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="urgency">Urgência</label>
+                        <select id="urgency" name="urgency">
+                            <option value="normal">Normal (até 1h)</option>
+                            <option value="expressa">Expressa (até 30min)</option>
+                            <option value="agendada">Agendada</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="cta-button cta-button--full">
+                    <i class="fas fa-calculator"></i> CALCULAR FRETE
+                </button>
+                <div id="freight-result" class="freight-result" aria-live="polite" hidden></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- SEÇÃO CONTATO -->
+    <section id="contato" class="contact" aria-labelledby="contato-title">
+        <div class="container">
+            <header class="section-header">
+                <h2 id="contato-title">FALE CONOSCO</h2>
+            </header>
+            <div class="contact-grid">
+                <!-- Informações de Contato -->
+                <div class="contact-info-block">
+                    <h3>Canais de Atendimento</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>E-mail</h4>
+                            <a href="mailto:motoboyccr@gmail.com">motoboyccr@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Telefone</h4>
+                            <a href="tel:+551131361615">(11) 3136-1615</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/551131361615" target="_blank" rel="noopener noreferrer">(11) 3136-1615</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Horário de Atendimento</h4>
+                            <span>24 horas, 7 dias por semana</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulário de Contato -->
+                <div class="contact-form-block">
+                    <h3>Envie uma Mensagem</h3>
+                    <form id="contact-form" class="contact-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-name">Nome <span class="required" aria-hidden="true">*</span></label>
+                                <input type="text" id="contact-name" name="name" placeholder="Seu nome completo" required autocomplete="name">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">E-mail <span class="required" aria-hidden="true">*</span></label>
+                                <input type="email" id="contact-email" name="email" placeholder="seu@email.com" required autocomplete="email">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-phone">Celular com DDD <span class="required" aria-hidden="true">*</span></label>
+                            <input type="tel" id="contact-phone" name="phone" placeholder="(11) 99999-9999" required autocomplete="tel" pattern="^\(\d{2}\)\s\d{4,5}-\d{4}$">
+                            <small class="form-hint">Formato: (DDD) 9XXXX-XXXX</small>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject">Assunto <span class="required" aria-hidden="true">*</span></label>
+                            <select id="contact-subject" name="subject" required>
+                                <option value="">Selecione...</option>
+                                <option value="orcamento">Orçamento / Cotação</option>
+                                <option value="trabalhe">Trabalhe Conosco</option>
+                                <option value="integracao">Integração / API</option>
+                                <option value="suporte">Suporte Técnico</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Mensagem <span class="required" aria-hidden="true">*</span></label>
+                            <textarea id="contact-message" name="message" rows="5" placeholder="Como podemos ajudar?" required></textarea>
+                        </div>
+                        <button type="submit" class="cta-button cta-button--full">
+                            <i class="fas fa-paper-plane"></i> ENVIAR MENSAGEM
+                        </button>
+                        <div id="contact-form-status" class="form-status" aria-live="polite" hidden></div>
+                    </form>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Rodapé -->
-    <footer class="footer">
+    <footer class="footer" role="contentinfo">
         <div class="container">
-            <p><i class="fas fa-phone"></i> (11) 3136-1615 | Atendimento 24 horas</p>
-            <p>&copy; 2024 Motoboy Barueri - Todos os direitos reservados</p>
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">CAMELO ENTREGAS</div>
+                    <p>Motofrete rápido, seguro e sem burocracia em Osasco e região.</p>
+                    <div class="footer-social">
+                        <a href="https://wa.me/551131361615" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">HOME</a></li>
+                        <li><a href="#sobre">SOBRE</a></li>
+                        <li><a href="#trabalhe-conosco">TRABALHE CONOSCO</a></li>
+                        <li><a href="#integracao">INTEGRAÇÃO</a></li>
+                        <li><a href="#calcule-frete">Calcule seu Frete</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contato</h4>
+                    <address>
+                        <p><i class="fas fa-envelope"></i> <a href="mailto:motoboyccr@gmail.com">motoboyccr@gmail.com</a></p>
+                        <p><i class="fas fa-phone"></i> <a href="tel:+551131361615">(11) 3136-1615</a></p>
+                        <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/551131361615" target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
+                    </address>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2026 www.cameloentregas.com.br - Todos os direitos reservados</p>
+                <p class="footer-credits">Desenvolvido por <a href="https://mappsistemas.com.br" target="_blank" rel="noopener noreferrer">Mapp Sistemas</a></p>
+                <p class="footer-legal">
+                    <a href="/politica-privacidade">Política de Privacidade</a>
+                    <span class="separator" aria-hidden="true">|</span>
+                    <a href="/termos-uso">Termos de Uso</a>
+                </p>
+            </div>
         </div>
     </footer>
+
+    <!-- Banner de Cookies -->
+    <div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Consentimento de cookies" aria-describedby="cookie-desc" hidden>
+        <div class="cookie-content">
+            <p id="cookie-desc">Utilizamos cookies para melhorar sua experiência, analisar tráfego e personalizar conteúdo. Ao continuar, você concorda com nossa <a href="/politica-privacidade">Política de Privacidade</a>.</p>
+            <div class="cookie-actions">
+                <button type="button" id="cookie-accept" class="cta-button">Aceitar</button>
+                <button type="button" id="cookie-reject" class="cta-button cta-button--outline">Recusar</button>
+            </div>
+        </div>
+    </div>
 
     <!-- Botão do WhatsApp Flutuante -->
     <a href="https://wa.me/551131361615" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">

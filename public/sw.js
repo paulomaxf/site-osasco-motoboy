@@ -1,9 +1,9 @@
 /**
- * Service Worker - Motoboy Barueri
+ * Service Worker - Camelo Entregas
  * Cache básico para performance offline
  */
 
-const CACHE_NAME = 'motoboy-barueri-v1';
+const CACHE_NAME = 'camelo-entregas-v1';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
@@ -83,8 +83,8 @@ self.addEventListener('push', (event) => {
   const data = event.data.json();
   const options = {
     body: data.body,
-    icon: '/icon-192.png',
-    badge: '/icon-192.png',
+    icon: '/icon-192.svg',
+    badge: '/icon-192.svg',
     vibrate: [200, 100, 200],
     data: data.data,
     actions: [
