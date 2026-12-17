@@ -1,7 +1,7 @@
 {
   "name": "camelo-entregas",
   "version": "1.0.0",
-  "description": "Camelo Entregas - Motofrete rápido em Osasco e região. ENTREGAS EM MINUTOS PARA, SEM CONTRATO PARA, SEM COMISSÕES PARA.",
+  "description": "Camelo Entregas - Motofrete rápido em Osasco e região. ENTREGAS EM MINUTOS, SEM CONTRATO, SEM COMISSÕES.",
   "type": "module",
   "scripts": {
     "dev": "vite",
